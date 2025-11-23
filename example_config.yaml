@@ -1,0 +1,44 @@
+PARTICIPANTS:
+  - name: "Dog Man"
+    email: "dogman@petey.com"
+    dont_pair:
+      - "Petey"
+      - "Li'l Petey"
+  - name: "Petey"
+    email: "petey@dogman.com"
+    dont_pair:
+      - "Dog Man"
+      - "Sarah Hatoff"
+  - name: "Li'l Petey"
+    email: "lilpetey@dogman.com"
+    dont_pair:
+      - "Petey"
+      - "Dog Man"
+  - name: "Sarah Hatoff"
+    email: "sarah@dogman.com"
+    dont_pair:
+      - "Chief"
+
+CATEGORIES:
+  - "Chew Toys"
+  - "Art Supplies"
+  - "Books"
+  - "Fishy Snacks"
+
+# MESSAGE
+MESSAGE: |
+  Woof woof, {}! 🐾
+  It's time for the annual Secret Santa Paws-ty! Your mission, should you choose to sniff it out, is to find the purr-fect gift for your designated pal!
+  Your Secret Santa target is:
+  ✨ {} ✨
+  Keep it a secret – no barking out the details! 🎄
+  Happy hunting and good luck! If you need any ideas or have any questions, just howl at the moon or send a message to the Chief.
+  Happy gifting,
+  Dog Man - The Top Dog Coordinator 🎁
+  Your Officially Awesome Secret Santa Organizer
+
+CATEGORY_MESSAGE: |
+  Hey there, {}!
+  Good news! You've been assigned a stocking stuffer category for this year's festivities.
+  Your category is: ✨ {} ✨
+  Happy shopping, and don't forget to be a good boy/girl!
